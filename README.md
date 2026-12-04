@@ -1,5 +1,5 @@
 # CRUD MongoDB
-# CRUD MongoDB - Universidade
+
 
 ## Descrição
 Projeto desenvolvido como atividade prática, com o objetivo de implementar operações CRUD utilizando MongoDB e realizar o mapeamento de dados de um banco de dados relacional para um banco NoSQL.
